@@ -105,7 +105,7 @@
                 :class="{ unfunded: item.status === 'not_funded' }"
               >
                 <td class="num">{{ item.priority }}</td>
-                <td><strong>{{ item.sku }}</strong></td>
+                <td class="nowrap"><strong>{{ item.sku }}</strong></td>
                 <td>{{ translateProductName(item.name) }}</td>
                 <td><span :class="['badge', item.trend]">{{ t(`trends.${item.trend}`) }}</span></td>
                 <td class="num">{{ item.forecasted_demand.toLocaleString() }}</td>
@@ -373,9 +373,21 @@ export default {
   transition: opacity 0.15s ease;
 }
 
+/* 12 columns: tighter cell padding keeps the table within the card at ~1200px */
+.restock-table th,
+.restock-table td {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.restock-table .num,
+.restock-table .nowrap,
+.restock-table .badge {
+  white-space: nowrap;
+}
+
 .restock-table .num {
   text-align: right;
-  white-space: nowrap;
 }
 
 .restock-table tr.unfunded td {

@@ -251,6 +251,18 @@ body {
   position: relative;
 }
 
+/* With 7 tabs the header no longer fits on laptop widths: drop the subtitle and
+   tighten the tabs so the nav stays on one line without horizontal page scroll */
+@media (max-width: 1280px) {
+  .subtitle {
+    display: none;
+  }
+
+  .nav-tabs a {
+    padding: 0.625rem 0.625rem;
+  }
+}
+
 .nav-tabs a:hover {
   color: #0f172a;
   background: #f1f5f9;
