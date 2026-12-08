@@ -22,6 +22,9 @@
           <router-link to="/demand" :class="{ active: $route.path === '/demand' }">
             {{ t('nav.demandForecast') }}
           </router-link>
+          <router-link to="/restocking" :class="{ active: $route.path === '/restocking' }">
+            {{ t('nav.restocking') }}
+          </router-link>
           <router-link to="/reports" :class="{ active: $route.path === '/reports' }">
             Reports
           </router-link>
@@ -236,7 +239,9 @@ body {
 }
 
 .nav-tabs a {
-  padding: 0.625rem 1.25rem;
+  /* Tighter padding + nowrap keep all 7 tabs on one line (Restocking added a tab) */
+  padding: 0.625rem 0.875rem;
+  white-space: nowrap;
   color: #64748b;
   text-decoration: none;
   font-weight: 500;
@@ -244,6 +249,18 @@ body {
   border-radius: 6px;
   transition: all 0.2s ease;
   position: relative;
+}
+
+/* With 7 tabs the header no longer fits on laptop widths: drop the subtitle and
+   tighten the tabs so the nav stays on one line without horizontal page scroll */
+@media (max-width: 1280px) {
+  .subtitle {
+    display: none;
+  }
+
+  .nav-tabs a {
+    padding: 0.625rem 0.625rem;
+  }
 }
 
 .nav-tabs a:hover {
