@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +113,15 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: {
+      title: '送信済み発注',
+      description: '補充発注タブから送信された発注',
+      empty: '送信済みの補充発注はまだありません。',
+      submittedOn: '送信日',
+      leadTime: 'リードタイム',
+      days: '{count}日',
+      total: '合計コスト'
+    },
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -188,6 +198,47 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算内で需要予測に基づく補充発注を計画',
+    budget: '予算',
+    availableBudget: '利用可能な予算',
+    budgetHint: '予測をすべてカバーするには{amount}が必要です',
+    plannedCost: '計画コスト',
+    remaining: '残り予算',
+    leadTime: '配達リードタイム',
+    days: '{count}日',
+    itemsFunded: '{total}品目中{funded}品目に予算配分',
+    recommendations: '推奨品目',
+    recommendationsHint: '需要トレンドと予測成長率で順位付け。数量は今後30日間の予測需要から在庫数を差し引いたものです。',
+    placeOrder: '発注する',
+    placing: '発注中...',
+    orderPlaced: '発注 {number} を送信しました: {cost}、{days}日後に配達予定。',
+    viewOrders: '注文で表示',
+    orderFailed: '発注に失敗しました',
+    noItems: '少なくとも1品目に配分するには予算を増やしてください。',
+    table: {
+      priority: '#',
+      sku: 'SKU',
+      itemName: '品目名',
+      trend: 'トレンド',
+      forecast: '予測',
+      onHand: '在庫',
+      recommended: '推奨数',
+      orderQty: '発注数',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム',
+      status: 'ステータス'
+    },
+    status: {
+      included: '全数',
+      partial: '一部',
+      not_funded: '予算外'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -204,6 +255,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '送信済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
@@ -359,7 +411,14 @@ export default {
     '48V DC Power Supply Unit': '48V DC電源ユニット',
     'USB-C PD 100W Power Supply': 'USB-C PD 100W電源',
     'Battery Backup Power Supply': 'バッテリバックアップ電源',
-    'Adjustable Bench Power Supply': '可変ベンチ電源'
+    'Adjustable Bench Power Supply': '可変ベンチ電源',
+    'Industrial Widget Type A': '産業用ウィジェット タイプA',
+    'Steel Bearing Assembly': 'スチールベアリング組立',
+    'High-Temperature Gasket': '耐熱ガスケット',
+    'Electric Motor 5HP': '電動モーター 5HP',
+    'Oil Filter Cartridge': 'オイルフィルターカートリッジ',
+    'Pressure Relief Valve': '圧力逃し弁',
+    'Logic Controller Board': 'ロジックコントローラーボード'
   },
 
   // Customer Names

@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,15 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      description: 'Restocking orders placed from the Restocking tab',
+      empty: 'No restocking orders submitted yet.',
+      submittedOn: 'Submitted',
+      leadTime: 'Lead Time',
+      days: '{count} days',
+      total: 'Total Cost'
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -188,6 +198,47 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restocking orders from the demand forecast within a budget',
+    budget: 'Budget',
+    availableBudget: 'Available Budget',
+    budgetHint: 'Covering the full forecast costs {amount}',
+    plannedCost: 'Planned Cost',
+    remaining: 'Remaining Budget',
+    leadTime: 'Delivery Lead Time',
+    days: '{count} days',
+    itemsFunded: '{funded} of {total} items funded',
+    recommendations: 'Recommended Items',
+    recommendationsHint: 'Ranked by demand trend and forecast growth. Quantities cover the next 30 days of forecast demand minus stock on hand.',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    orderPlaced: 'Order {number} submitted: {cost}, expected delivery in {days} days.',
+    viewOrders: 'View in Orders',
+    orderFailed: 'Failed to place order',
+    noItems: 'Increase the budget to fund at least one item.',
+    table: {
+      priority: '#',
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      onHand: 'On Hand',
+      recommended: 'Recommended',
+      orderQty: 'Order Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time',
+      status: 'Status'
+    },
+    status: {
+      included: 'Included',
+      partial: 'Partial',
+      not_funded: 'Not funded'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: 'Time Period',
@@ -204,6 +255,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
